@@ -1,0 +1,5 @@
+{
+  "name": "Pac-Clone Pro",
+  "description": "A retro-inspired Pac-Man clone with an Android-style UI, featuring dynamic ghost commentary powered by Gemini AI.",
+  "requestFramePermissions": []
+}

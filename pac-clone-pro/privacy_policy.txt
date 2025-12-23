@@ -1,0 +1,18 @@
+Privacy Policy for Pac-Clone Pro
+
+Last Updated: May 2024
+
+1. DATA COLLECTION
+Pac-Clone Pro does not collect, store, or transmit any personal data or personally identifiable information (PII). All gameplay occurs locally within the user's web browser session.
+
+2. ANALYTICS AND TRACKING
+We do not use tracking cookies, analytics services, or third-party marketing tools.
+
+3. DATA STORAGE
+Game scores and progress are stored in the application's volatile memory (RAM) and are deleted when the browser tab is closed or refreshed. No data is written to permanent storage or external servers.
+
+4. THIRD-PARTY SERVICES
+While the application may utilize browser APIs for rendering, no external data processing occurs outside of the immediate execution context provided by the host environment.
+
+5. CONTACT
+For questions regarding this policy, please refer to the project repository documentation.
